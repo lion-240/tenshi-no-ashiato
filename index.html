@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>天使の足跡｜紹介</title>
+<meta name="claude:search" content="お葬式の希望を軽く書いておけるメモ帳アプリ「天使の足跡」の紹介ページ。お葬式の話をしにくいという課題と、気軽に書いておくことで家族が迷わずに済むという解決を説明し、7つのカードと使い方を紹介する。うす水色の方眼にパールの羽を描いた、白と水色のやさしいデザイン。">
+<meta name="theme-color" content="#bcddfd">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500&family=Zen+Maru+Gothic:wght@400;500;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;1,500&display=swap" rel="stylesheet">
+<style>
+/* VOICE: やさしく、軽く。重いテーマを、かわいいメモ帳として紹介する
+   IDEA: 方眼ノートにパールのビーズで羽をデコった表紙
+   PICTURE: 大きなパールの羽とキラキラ
+   COLOUR/TYPE: うす水色の方眼、白、紺。Zen Maru Gothic＋英字はイタリックのセリフ
+   LAYOUT: 1列。表紙→WHY→HOW→POINT→START */
+:root{color-scheme:light;--bg:#dfeaf5;--grid:#c9dbee;--ink:#3e5a7e;--btn:#b5d9f8;--btnline:#8fc2ef;--btnink:#2f5f92;--sub:#6a7ea3;--line:#bcd0e8;--accent:#7fb2e5;--soft:#eef5fc}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:16px/1.8 "Zen Maru Gothic",system-ui,sans-serif;overflow-x:clip;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:22px 22px}
+.wrap{max-width:640px;margin:0 auto;padding:0 18px 60px}
+.en{font-family:"Cormorant Garamond",serif;color:#6fa6dc;font-size:20px;letter-spacing:.32em;font-weight:500;text-transform:uppercase}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>.start{position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 40px;margin-top:22px;border-radius:999px;background:var(--btn);color:var(--btnink);border:1.5px solid var(--btnline);text-decoration:none;font-weight:700;letter-spacing:.2em;box-shadow:0 0 14px #ffffffcc,0 3px 0 #9cc6ee}.start:focus-visible{outline:3px solid var(--accent);outline-offset:3px}.hero{padding-bottom:44px}</style><style>
+.hero{position:relative;overflow:hidden;text-align:center;padding:10px 0 34px;
+background:linear-gradient(180deg,#bcddfd 0%,#bcddfd 68%,#dfeaf5 100%)}
+.logo{display:block;width:min(100%,820px);height:auto;margin:0 auto}
+.crest{position:relative;display:flex;align-items:center;justify-content:center;gap:clamp(2px,1.5vw,10px);max-width:640px;margin:0 auto}
+.wing{width:clamp(54px,17vw,120px);height:auto;flex:none;filter:drop-shadow(0 0 4px #fff) drop-shadow(0 2px 6px #6f8fd888);overflow:visible}
+.wing.r{transform:scaleX(-1)}
+.ttl{position:relative;padding:22px 0 0}
+.ttl .top{position:absolute;left:50%;top:0;width:130px;transform:translateX(-50%);overflow:visible}
+.ttl h1{position:relative;margin:0;font-family:"Shippori Mincho B1","Zen Old Mincho",serif;font-weight:500;font-size:clamp(34px,10.5vw,62px);line-height:1.15;letter-spacing:.06em;color:#fff;white-space:nowrap;
+text-shadow:0 0 2px #fff,0 0 12px #ffffffd0,0 2px 18px #5f84d899}
+.tw{position:relative}.ttl .swash{position:absolute;left:-8%;bottom:-16px;width:116%;height:30px;overflow:visible;pointer-events:none}
+.sub{display:flex;align-items:center;gap:8px;justify-content:center;margin-top:20px;color:#fff;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(15px,4.2vw,20px);letter-spacing:.14em;text-shadow:0 0 8px #fff,0 1px 6px #5f84d8aa;white-space:nowrap}
+.sub i{display:block;height:1px;flex:1;min-width:16px;max-width:70px;background:linear-gradient(90deg,transparent,#fff)}
+.sub i:last-child{transform:scaleX(-1)}
+.sub b{font-weight:400;font-size:.7em}
+.hero .spk{position:absolute;fill:#fff;filter:drop-shadow(0 0 4px #fff);animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:.35;transform:scale(.75)}50%{opacity:1;transform:scale(1.1)}}
+.hero .lead{position:relative;font-size:14px;color:var(--ink);margin:4px 16px 0;line-height:1.8}
+</style>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><radialGradient id="pearl" cx="35%" cy="30%" r="70%"><stop offset="0" stop-color="#fff"/><stop offset=".55" stop-color="#f3f1fb"/><stop offset="1" stop-color="#c3c8e6"/></radialGradient><path id="star" d="M10 0 Q11 9 20 10 Q11 11 10 20 Q9 11 0 10 Q9 9 10 0Z"/></defs></svg>
+<header class="hero">
+  <img class="logo" id="crest" src="logo.webp" width="1600" height="421" alt="天使の足跡 Angel's Footprints">
+  <p class="lead">考えたくないけど、逃げたくない。<br>最後に言い残すことがないように。</p>
+  <a class="start" href="app.html">START</a>
+</header>
+
+<div class="wrap" style="padding-top:26px">
+
+<style>
+.box{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:26px 22px;margin:0 0 22px;box-shadow:0 2px 0 #c3d6ec}
+.box h2{font-size:24px;line-height:1.3;margin:0 0 12px}
+.box p{margin:0 0 10px}
+.box p:last-child{margin:0}
+.lab{display:inline-block;border:1.5px solid var(--btnline);border-radius:6px;padding:0 10px;font-size:13px;margin-bottom:10px}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:14px}
+.pair div{background:var(--soft);border-radius:14px;padding:14px}
+.pair b{display:block;font-size:14px;margin-bottom:4px}
+@media(max-width:520px){.pair{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="box">
+  <div class="en">WHY</div>
+  <h2>お葬式の話って、しにくい。</h2>
+  <p>「縁起でもない」と言われがちで、家族ともなかなか話せません。でも事故や事件、急な病気で、その日はとつぜん来ることもあります。</p>
+  <p>そのとき残された人は「本人ならどうしたかったんだろう」と迷いながら、短い時間でたくさんのことを決めなければいけません。</p>
+  <div class="pair">
+    <div><b>エンディングノートは…</b>財産や手続きのことが中心で、書くのが重い。若い人には手に取りにくい。</div>
+    <div><b>天使の足跡は…</b>見た目、お花、流してほしい曲。わたしらしさだけを、メモ感覚で気軽に書ける。</div>
+  </div>
+</section>
+
+<style>
+.cards{list-style:none;padding:0;margin:14px 0 0;display:grid;gap:8px}
+.cards li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px dashed var(--line)}
+.cards li:last-child{border:0}
+.cards .n{font-family:"Cormorant Garamond",serif;font-size:22px;letter-spacing:.08em;color:#6fa6dc;font-weight:500}
+.cards small{display:block;color:var(--sub);font-size:14px}
+</style>
+<section class="box">
+  <div class="en">HOW</div>
+  <h2>7枚のカードを、書けるところから。</h2>
+  <p>全部うめなくて大丈夫。書けたカードにはパールがひとつ増えていきます。</p>
+  <ol class="cards">
+    <li><span class="n">01</span><div>見た目・身だしなみ<small>メイクやひげ、髪型、着たい服</small></div></li>
+    <li><span class="n">02</span><div>お花<small>バラやかすみ草など、好きなお花と色</small></div></li>
+    <li><span class="n">03</span><div>音楽のセトリ<small>流してほしい曲を順番に。入場のとき、最後のときなど</small></div></li>
+    <li><span class="n">04</span><div>会場の雰囲気<small>「悲しんでほしい」から「楽しんでほしい」までスライダーで</small></div></li>
+    <li><span class="n">05</span><div>お願い<small>してほしいこと・してほしくないこと</small></div></li>
+    <li><span class="n">06</span><div>そばに置いてほしいもの<small>好きな本、お気に入りのぬいぐるみ</small></div></li>
+    <li><span class="n">07</span><div>みんなへの伝言<small>家族や友だちに、ひとことずつ</small></div></li>
+  </ol>
+</section>
+
+<style>
+.pts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.pts div{background:var(--soft);border-radius:14px;padding:14px 12px;text-align:center;font-size:14px;line-height:1.6}
+.pts b{display:block;font-size:15px;margin-bottom:2px}
+@media(max-width:520px){.pts{grid-template-columns:minmax(0,1fr)}}
+.note{font-size:12px;color:var(--sub);text-align:center;margin:26px 0 0}
+.end{text-align:center;padding:10px 0}
+</style>
+<section class="box">
+  <div class="en">POINT</div>
+  <h2>気持ちは変わるから、何度でも。</h2>
+  <div class="pts">
+    <div><b>書きなおせる</b>さいごに書いた日が残るので、気が向いたときに更新</div>
+    <div><b>見せられる</b>まとめページを文章コピーやPDFにして家族に</div>
+    <div><b>自分だけ</b>書いたことはスマホの中だけに保存</div>
+  </div>
+</section>
+
+<div class="end"><a class="start" href="app.html">START</a></div>
+<p class="note">「天使の足跡」は気持ちを伝えるためのメモです。遺言のような法的な効力はありません。<br>by lion240</p>
+</div>
+
+<script>
+{
+const cr=document.getElementById('crest');
+if('serviceWorker' in navigator){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
+}
+</script>
+</body>
+</html>

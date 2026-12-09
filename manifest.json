@@ -1,0 +1,11 @@
+{
+  "name": "天使の足跡",
+  "short_name": "天使の足跡",
+  "description": "お葬式の希望を軽く書いておけるメモ帳",
+  "start_url": "app.html",
+  "display": "standalone",
+  "background_color": "#dfeaf5",
+  "theme_color": "#bcddfd",
+  "lang": "ja",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
